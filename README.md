@@ -63,7 +63,11 @@ The project also contains the default `ios`, `web` and `windows` folders generat
 
 ## Screenshots
 
-Not added yet.
+Rendered from the real screens by a widget test (`test/screenshots_test.dart`, see PR #2) with current Flutter, using sample notes. Colours and bar text can differ slightly from the 2022 SDK look.
+
+| Notes list | Edit note |
+|---|---|
+| ![Notes list](docs/screenshots/list.png) | ![Edit note](docs/screenshots/edit.png) |
 
 ## License
 
