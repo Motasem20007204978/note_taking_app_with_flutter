@@ -42,21 +42,21 @@ Future<void> _shot(WidgetTester tester, Widget home, String name) async {
 void main() {
   setUpAll(_loadFonts);
 
-  testWidgets('welcome', skip: !_enabled, (tester) async {
+  testWidgets('welcome', (tester) async {
     await _shot(tester, const GetStartedPage(), '1-welcome');
-  });
+  }, skip: !_enabled);
 
-  testWidgets('empty list', skip: !_enabled, (tester) async {
+  testWidgets('empty list', (tester) async {
     NoteClass.notes.clear();
     await _shot(tester, const HomePage(), '2-empty');
-  });
+  }, skip: !_enabled);
 
-  testWidgets('list and edit', skip: !_enabled, (tester) async {
+  testWidgets('list and edit', (tester) async {
     NoteClass.notes.clear();
     NoteClass.fill(1, 'Sample: shopping', 'Milk, bread, eggs', 0xfff7bd02, 'Mon Jun 06 10:15:00');
     NoteClass.fill(2, 'Sample: lecture', 'Widgets and state', 0xffcdff90, 'Tue Jun 07 09:00:00');
     NoteClass.fill(3, 'Sample: ideas', 'Dark mode, search', 0xffafcbfa, 'Wed Jun 08 18:30:00');
     await _shot(tester, const HomePage(), '3-list');
     await _shot(tester, CreateEditNote(2), '4-edit');
-  });
+  }, skip: !_enabled);
 }
